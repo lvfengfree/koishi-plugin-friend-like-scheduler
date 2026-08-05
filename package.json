@@ -37,6 +37,9 @@
   "engines": {
     "node": ">=18"
   },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
   "koishi": {
     "description": {
       "en": "Schedule QQ friend like tasks for OneBot/NapCat with daily random plans, instant execution, next-day previews, and completion summaries.",
