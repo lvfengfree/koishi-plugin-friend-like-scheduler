@@ -1,10 +1,13 @@
 {
   "name": "koishi-plugin-friend-like-scheduler",
-  "version": "0.1.0",
-  "description": "A Koishi plugin for scheduling OneBot/NapCat QQ friend like tasks with random plans and daily notifications.",
+  "version": "1.0.0",
+  "description": "一个给指定 QQ 好友每天主页点赞的 Koishi + OneBot/NapCat 自动任务插件。",
   "main": "index.js",
   "type": "commonjs",
   "author": "lvfengfree",
+  "contributors": [
+    "Kia_F <cooper_bt@163.com>"
+  ],
   "license": "MIT",
   "homepage": "https://github.com/lvfengfree/koishi-plugin-friend-like-scheduler",
   "repository": {
@@ -28,10 +31,17 @@
     "index.js",
     "lib.js",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.md"
   ],
   "engines": {
     "node": ">=18"
+  },
+  "koishi": {
+    "description": {
+      "en": "Schedule QQ friend like tasks for OneBot/NapCat with daily random plans, instant execution, next-day previews, and completion summaries.",
+      "zh": "为 OneBot/NapCat 提供 QQ 好友任务排程，支持每日随机计划、立即执行、次日预告与完成汇总通知。"
+    }
   },
   "peerDependencies": {
     "koishi": "^4.0.0"
