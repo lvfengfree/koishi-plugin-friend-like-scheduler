@@ -7,7 +7,7 @@
 [![OneBot](https://img.shields.io/badge/OneBot-v11-2ea44f?style=flat-square)](https://onebot.dev/)
 [![NapCat](https://img.shields.io/badge/NapCat-Compatible-ff6b35?style=flat-square)](https://napneko.github.io/)
 
-一个专门给 Koishi + OneBot/NapCat 场景准备的 QQ 好友任务插件。
+一个给指定 QQ 好友每天主页点赞的 Koishi + OneBot/NapCat 自动任务插件。
 
 它可以为多个好友生成每日随机任务时间，支持即时执行、次日任务预告、完成通知，并且会尽量避免同一个好友连续两天落在同一时刻。
 
